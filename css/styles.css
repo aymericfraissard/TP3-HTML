@@ -4868,7 +4868,7 @@ td:last-child {
     width         : var(--width-label);
     font-family   : var(--type-body);
     font-size     : 1.1rem;
-    font-weight   : 300;
+    font-weight   : 400;
     text-transform: uppercase;
     letter-spacing: 0.3em;
     color         : var(--color-text);
